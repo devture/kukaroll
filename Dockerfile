@@ -6,7 +6,7 @@
 # The receiver needs only the binary.
 # The executor runs git and the project's hooks inside the host's namespaces, so the image ships nothing else either.
 
-FROM docker.io/rust:1.100.0-alpine3.24@sha256:de1e0058543a81ed7b046629167db587c67a94bdf37cce14eb27f0ec83baaffb AS build
+FROM docker.io/rust:1.100.1-alpine3.24@sha256:58c0847f0a3b39cdc40cfa54ee50ae7e28a0ca255a61dc4879229c8c2da7ab72 AS build
 WORKDIR /build
 COPY Cargo.toml Cargo.lock ./
 COPY src/ ./src/
